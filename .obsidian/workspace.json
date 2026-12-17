@@ -11,14 +11,10 @@
             "id": "bbef27700c84ca0c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "צוות/בילדר.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "בילדר"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -99,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "צוות/בילדר.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +113,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "צוות/בילדר.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +155,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "צוות/בילדר.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,8 +182,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8cabb2d5b12bc1b2",
+  "active": "bbef27700c84ca0c",
   "lastOpenFiles": [
+    "צוות/בילדר.md",
     "החלטות/שיחת התאמה 30 דקות בזום בחינם.md",
     "נכסים/VSL האבחון.md",
     "מסרים והצעה/משפט המיצוב.md",
@@ -216,7 +210,6 @@
     "למידות/פורמט קייס סטאדי לאתר.md",
     "למידות/ערוצי שיווק ותקציב.md",
     "למידות/מספרי המשפך.md",
-    "למידות/מאסטרמיינדים.md",
     "צוות",
     "שיטת המסילה",
     "נכסים",
